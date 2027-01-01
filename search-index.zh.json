@@ -428,7 +428,7 @@
     "type": "race",
     "title": "莫干山跑山赛",
     "url": "https://race.ruhike.com/races/moganshan/",
-    "summary": "竹林、茶园与民国别墅群之间的技术型中长距离山地跑。",
+    "summary": "莫干山竹林、茶园与民国别墅群之间的技术型山地跑；2025 凯乐石莫干山跑山赛设 100 / 70 / 35 / 20 / 10 km 五个组别，100 km 组实际距离 103.1 km、累计爬升 5,791 m、关门 30 小时。",
     "keywords": "moganshan Moganshan Trail Run 中国 · 浙江 · 湖州德清"
   },
   {
@@ -444,7 +444,7 @@
     "type": "race",
     "title": "崇礼168超级越野赛",
     "url": "https://race.ruhike.com/races/chongli168/",
-    "summary": "冬奥滑雪山地上的长距离越野，夏季高山草甸与冬季雪景对比鲜明。",
+    "summary": "冬奥滑雪山地上的长距离越野，2025 年设崇礼168 / 崇礼100 / 雪如意70 / 太舞50 / 云顶30 / 阿那亚10 等组别，崇礼168 组实际距离 170.5 km、累计爬升 8,871 m、关门 48 小时；2025 年有来自 22 个国家和地区的 11,117 名选手参赛。",
     "keywords": "chongli168 Chongli 168 Ultra Trail 中国 · 河北 · 张家口崇礼"
   },
   {
@@ -452,15 +452,15 @@
     "type": "race",
     "title": "北京TNF100越野赛",
     "url": "https://race.ruhike.com/races/beijingtnf100/",
-    "summary": "北京西山与长城遗迹之间的经典城市周边越野，是中国越野跑的启蒙赛事之一。",
-    "keywords": "beijingtnf100 Beijing TNF100 中国 · 北京"
+    "summary": "北京市海淀区大西山（西山滑雪场起终点）的城市周边越野，2025 年设 100 / 60 / 25 / 10 / 5 km 五个项目，约 8,000 名选手参赛；100 km 关门 30 小时，串联香山、凤凰岭、国家植物园等近 20 处景区与古迹。",
+    "keywords": "beijingtnf100 Beijing TNF100 中国 · 北京 · 海淀大西山"
   },
   {
     "site": "race",
     "type": "race",
     "title": "武功山越野赛",
     "url": "https://race.ruhike.com/races/wugongshan/",
-    "summary": "高山草甸与云海之上奔跑，天气变化极快，是国内最具辨识度的山脊赛道之一。",
+    "summary": "高山草甸与云海之上奔跑，天气变化极快，是国内最具辨识度的山脊赛道之一；2025 户外特工·武功山越野赛 100 km 组实际约 99.6 km、累计爬升约 6,123 m、关门 30 小时，2026 第十届设 100 / 56 / 33 / 13 km 四个组别。",
     "keywords": "wugongshan Wugongshan Trail Race 中国 · 江西 · 萍乡"
   },
   {
@@ -468,7 +468,7 @@
     "type": "race",
     "title": "阳朔110越野赛",
     "url": "https://race.ruhike.com/races/yangshuo110/",
-    "summary": "喀斯特峰林、漓江支流与田园村道之间的技术越野。",
+    "summary": "喀斯特峰林、漓江支流与田园村道之间的技术越野；2025 NORTHLAND 诺诗兰阳朔100国际徒步越野赛 110 km 组实际距离约 117 km、累计爬升 4,295 m、关门 28 小时，另设 50 / 30 / 8 km 组别。",
     "keywords": "yangshuo110 Yangshuo 110 Trail 中国 · 广西 · 桂林阳朔"
   },
   {
@@ -484,8 +484,8 @@
     "type": "race",
     "title": "四姑娘山超级越野跑",
     "url": "https://race.ruhike.com/races/siguniang/",
-    "summary": "川西高海拔雪山与草甸之间，风景壮丽但海拔与天气是最大变量。",
-    "keywords": "siguniang Siguniang Mountain Ultra 中国 · 四川 · 阿坝"
+    "summary": "川西高海拔雪山与草甸之间，风景壮丽但海拔与天气是最大变量；2025 凯乐石环四姑娘山超级越野跑（UTMS）设梦想东壁 MXDB100（97.8 km / ↑4,446 m / 关门 31.5 小时）及梦幻之路 75、自由之魂 45、你好漂亮 50、快乐牛仔 35 等组别，最高点超过 4,500 m。",
+    "keywords": "siguniang Siguniang Mountain Ultra 中国 · 四川 · 阿坝 · 小金"
   },
   {
     "site": "race",
@@ -634,6 +634,14 @@
   {
     "site": "sky",
     "type": "sky",
+    "title": "山野天气、逐小时观星与空气：数据面板说明",
+    "url": "https://sky.ruhike.com/guide/",
+    "summary": "天空站的方法说明：晚霞/观星/徒步评分、今晚 20:00–05:00 逐小时观星条、高/中/低云层与露点、3 天 AQI/PM2.5/UV 预报、收藏与最近地点、数据来源与局限。",
+    "keywords": "方法 数据来源 评分 逐小时观星 云层 露点 CAPE 空气 AQI PM2.5 紫外线 收藏 山野天空"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
     "title": "空气与健康指南：AQI、PM2.5、臭氧与紫外线",
     "url": "https://sky.ruhike.com/air/",
     "summary": "US AQI 与 EU AQI、PM2.5/PM10、臭氧与二氧化氮、逆温烟霾、UV、高海拔运动呼吸与敏感人群建议，以及如何正确使用数据。",
@@ -642,10 +650,10 @@
   {
     "site": "nav",
     "type": "nav",
-    "title": "离线与电量指南",
+    "title": "离线地图包与电量指南",
     "url": "https://nav.ruhike.com/offline/",
-    "summary": "导航页能做什么、不能做什么，飞行模式测试、手机 GPS 原理、低温省电与充电宝、主地图与备份组合、缓存与隐私。",
-    "keywords": "离线 飞行模式 电量 充电宝 低温 GPS 缓存 隐私 导航 山野导航"
+    "summary": "西湖标毅离线包怎么预下载、离线验证与删除：路线走廊约 1.8 km 瓦片（地形 z12–16 / 卫星 z12–15 / 标准与暗色 z12–16）保存在本机浏览器，不上传；附低温省电、存储清理风险与第三方瓦片条款。",
+    "keywords": "离线 离线包 预下载 Service Worker 缓存 飞行模式 电量 充电宝 低温 GPS 隐私 山野导航"
   },
   {
     "site": "nav",

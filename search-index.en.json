@@ -428,7 +428,7 @@
     "type": "race",
     "title": "Moganshan Trail Run",
     "url": "https://race.ruhike.com/en/races/moganshan/",
-    "summary": "A technical middle-to-long mountain race through bamboo forest, tea hills and Republican-era villas.",
+    "summary": "A technical mountain run through Moganshan’s bamboo forest, tea hills and Republican-era villas. The 2025 Kailas Moganshan race offered 100 / 70 / 35 / 20 / 10 km: the 100 km measures 103.1 km with 5,791 m of ascent and a 30-hour cut-off.",
     "keywords": "moganshan 莫干山跑山赛 China · Zhejiang · Deqing"
   },
   {
@@ -444,7 +444,7 @@
     "type": "race",
     "title": "Chongli 168 Ultra Trail",
     "url": "https://race.ruhike.com/en/races/chongli168/",
-    "summary": "Long-distance trail racing on Chongli’s Winter Olympic ski mountains, with summer alpine meadows and winter snow.",
+    "summary": "Long-distance trail racing on Chongli’s Winter Olympic ski mountains. The 2025 edition offered Chongli 168 / 100 / Xueruyi 70 / Taiwoo 50 / Yunding 30 / Aranya 10 and more; Chongli 168 measures 170.5 km with 8,871 m of ascent and a 48-hour cut-off, with 11,117 runners from 22 countries and regions in 2025.",
     "keywords": "chongli168 崇礼168超级越野赛 China · Hebei · Chongli"
   },
   {
@@ -452,15 +452,15 @@
     "type": "race",
     "title": "Beijing TNF100",
     "url": "https://race.ruhike.com/en/races/beijingtnf100/",
-    "summary": "A classic race in Beijing’s Western Hills and Great Wall country — one of the events that introduced trail running to China.",
-    "keywords": "beijingtnf100 北京TNF100越野赛 China · Beijing"
+    "summary": "An urban-edge trail race in Beijing’s Haidian Western Hills (start/finish at Xishan Ski Resort). The 2025 edition offered 100 / 60 / 25 / 10 / 5 km with about 8,000 runners; the 100 km has a 30-hour cut-off and links nearly 20 scenic and historic sites including Fragrant Hills, Fenghuangling and the National Botanical Garden.",
+    "keywords": "beijingtnf100 北京TNF100越野赛 China · Beijing · Haidian"
   },
   {
     "site": "race",
     "type": "race",
     "title": "Wugongshan Trail Race",
     "url": "https://race.ruhike.com/en/races/wugongshan/",
-    "summary": "Running above alpine meadows and cloud seas — one of China’s most distinctive ridge races, with fast-changing weather.",
+    "summary": "Running above alpine meadows and cloud seas — one of China’s most distinctive ridge races, with fast-changing weather. The 2025 Wugongshan 100 km measured about 99.6 km with 6,123 m of ascent and a 30-hour cut-off; the 2026 10th edition offers 100 / 56 / 33 / 13 km.",
     "keywords": "wugongshan 武功山越野赛 China · Jiangxi · Pingxiang"
   },
   {
@@ -468,7 +468,7 @@
     "type": "race",
     "title": "Yangshuo 110 Trail",
     "url": "https://race.ruhike.com/en/races/yangshuo110/",
-    "summary": "A technical tour through karst peaks, Li River tributaries and farmland lanes.",
+    "summary": "A technical tour through karst peaks, Li River tributaries and farmland lanes. The 2025 NORTHLAND Yangshuo 100 offered a 110 km measuring about 117 km with 4,295 m of ascent and a 28-hour cut-off, plus 50 / 30 / 8 km categories.",
     "keywords": "yangshuo110 阳朔110越野赛 China · Guangxi · Yangshuo"
   },
   {
@@ -484,8 +484,8 @@
     "type": "race",
     "title": "Siguniang Mountain Ultra",
     "url": "https://race.ruhike.com/en/races/siguniang/",
-    "summary": "High-altitude alpine meadows beneath Sichuan’s snow peaks — magnificent, with altitude and weather the main variables.",
-    "keywords": "siguniang 四姑娘山超级越野跑 China · Sichuan · Aba"
+    "summary": "High-altitude alpine meadows beneath Sichuan’s snow peaks — magnificent, with altitude and weather the main variables. The 2025 Kailas Ultra Tour Mt Siguniang (UTMS) offered Dream East Wall MXDB100 (97.8 km / 4,446 m ascent / 31.5 h cut-off) plus MHZL 75, ZYZH 45, NHPL 50 and KLNZ 35 categories, reaching above 4,500 m.",
+    "keywords": "siguniang 四姑娘山超级越野跑 China · Sichuan · Aba · Xiaojin"
   },
   {
     "site": "race",
@@ -634,6 +634,14 @@
   {
     "site": "sky",
     "type": "sky",
+    "title": "Mountain weather, hourly stargazing and air: method",
+    "url": "https://sky.ruhike.com/en/guide/",
+    "summary": "How Mountain Sky works: glow/stargazing/hiking scores, 20:00–05:00 hourly stargazing strip, high/mid/low cloud and dew point, 3-day AQI/PM2.5/UV outlook, favourites and recents, sources and limits.",
+    "keywords": "method data sources scores hourly stargazing cloud dew point CAPE air AQI PM2.5 UV favourites sky"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
     "title": "Air and health guide",
     "url": "https://sky.ruhike.com/en/air/",
     "summary": "US and EU AQI, PM2.5/PM10, ozone and nitrogen dioxide, inversion haze, UV, exercise at altitude, sensitive groups and using data well.",
@@ -642,10 +650,10 @@
   {
     "site": "nav",
     "type": "nav",
-    "title": "Offline & battery guide",
+    "title": "Offline map pack & battery guide",
     "url": "https://nav.ruhike.com/en/offline/",
-    "summary": "What web navigation can and cannot do, airplane-mode test, phone GPS, cold and power banks, primary map and backups, caching and privacy.",
-    "keywords": "offline airplane mode battery power bank cold GPS cache privacy navigation nav"
+    "summary": "How to pre-download, verify and delete the West Lake Biaoyi offline pack: a ~1.8 km corridor of tiles (Terrain z12–16, Satellite z12–15, Standard/Dark z12–16) stored in this browser, never uploaded; cold battery tips, eviction risk and third-party tile terms.",
+    "keywords": "offline pack pre-download Service Worker cache airplane mode battery power bank cold GPS privacy navigation nav"
   },
   {
     "site": "nav",
