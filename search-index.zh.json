@@ -608,6 +608,78 @@
     "keywords": "valdaran Val d’Aran by UTMB 世界 · 欧洲 · 西班牙 · 比利牛斯"
   },
   {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "户外术语速查表 · 56 个中英词条",
+    "url": "https://wiki.ruhike.com/glossary/",
+    "summary": "面料与防水、保暖与睡眠、导航与地形、山地气象、安全急救、行走与环保六大类术语，输入关键词即时筛选。",
+    "keywords": "术语 词汇 DWR FP R值 GCJ-02 WGS84 三层穿衣 AQI 失温 闪避 山野百科"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
+    "title": "观星与夜空拍摄指南",
+    "url": "https://sky.ruhike.com/stars/",
+    "summary": "银河、流星雨、行星月相、暗适应与手机/相机参数、夜间安全，一份看星到拍星的完整指南。",
+    "keywords": "观星 银河 流星雨 英仙座 双子座 暗适应 星空 拍摄 曝光 月光 山野天空"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
+    "title": "山野气象指南：读懂山地预报",
+    "url": "https://sky.ruhike.com/weather/",
+    "summary": "山地预报为什么容易错、七个关键量、山谷风与午后雷暴、云与雾的判读、30-30 原则、台风山洪、冬季高海拔与决策阈值。",
+    "keywords": "山野气象 山地天气 雷暴 云 雾 山谷风 台风 山洪 30-30 高海拔 风寒 预报 山野天空"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
+    "title": "空气与健康指南：AQI、PM2.5、臭氧与紫外线",
+    "url": "https://sky.ruhike.com/air/",
+    "summary": "US AQI 与 EU AQI、PM2.5/PM10、臭氧与二氧化氮、逆温烟霾、UV、高海拔运动呼吸与敏感人群建议，以及如何正确使用数据。",
+    "keywords": "空气质量 AQI PM2.5 PM10 臭氧 UV 紫外线 逆温 烟霾 高海拔 呼吸 敏感人群 山野天空"
+  },
+  {
+    "site": "nav",
+    "type": "nav",
+    "title": "离线与电量指南",
+    "url": "https://nav.ruhike.com/offline/",
+    "summary": "导航页能做什么、不能做什么，飞行模式测试、手机 GPS 原理、低温省电与充电宝、主地图与备份组合、缓存与隐私。",
+    "keywords": "离线 飞行模式 电量 充电宝 低温 GPS 缓存 隐私 导航 山野导航"
+  },
+  {
+    "site": "nav",
+    "type": "nav",
+    "title": "GPX / KML 导出与导入教程",
+    "url": "https://nav.ruhike.com/gpx/",
+    "summary": "轨迹、路线与航点，两步路/Garmin/Komoot/AllTrails 导出，WGS84 与 GCJ-02/BD-09 偏移，导入检查与常见排查。",
+    "keywords": "GPX KML 导出 导入 轨迹 路线 航点 WGS84 GCJ-02 BD-09 两步路 Garmin Komoot AllTrails 山野导航"
+  },
+  {
+    "site": "nav",
+    "type": "nav",
+    "title": "偏航、迷路与求救指南",
+    "url": "https://nav.ruhike.com/emergency/",
+    "summary": "60 m/35 m 偏航提醒与精度圈、STOP 四步、原地庇护、110/120/112 与坐标模板、哨声灯光信号、队友分工与无信号最后手段。",
+    "keywords": "偏航 迷路 求救 救援 STOP 110 120 112 坐标 WGS84 哨声 灯光 失温 队友 山野导航"
+  },
+  {
+    "site": "portal",
+    "type": "portal",
+    "title": "从一条短线开始：四步准备法",
+    "url": "https://ruhike.com/start/",
+    "summary": "选一条安全短线、读百科、看天与空气、装好导航与备份；第一次认真进山的完整指南与 10 分钟出发清单。",
+    "keywords": "新手 入门 四步准备法 选线 装备 天气 导航 清单 第一次徒步 入野户外"
+  },
+  {
+    "site": "portal",
+    "type": "portal",
+    "title": "更新日志与编辑标准",
+    "url": "https://ruhike.com/log/",
+    "summary": "公开记录六站上线、内容深扩、编辑与核实流程、来源与许可、更正反馈及当前未完成清单。",
+    "keywords": "更新日志 编辑标准 来源 许可 更正 未完成 上线 入野户外"
+  },
+  {
     "site": "sky",
     "type": "event",
     "title": "象限仪座流星雨",

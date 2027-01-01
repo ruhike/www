@@ -608,6 +608,78 @@
     "keywords": "valdaran 瓦尔达兰超级越野赛 World · Europe · Spain · Pyrenees"
   },
   {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Outdoor glossary · 56 bilingual terms",
+    "url": "https://wiki.ruhike.com/en/glossary/",
+    "summary": "Fabric and waterproofing, insulation and sleep, navigation and terrain, mountain weather, safety and first aid, walking and leave no trace — filter instantly.",
+    "keywords": "glossary terms DWR fill power R-value GCJ-02 WGS84 layering AQI hypothermia wiki"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
+    "title": "Stargazing and night-sky photography",
+    "url": "https://sky.ruhike.com/en/stars/",
+    "summary": "Milky Way, meteor showers, planets and moon phases, dark adaptation, phone and camera settings, night safety.",
+    "keywords": "stargazing Milky Way meteor shower Perseids Geminids dark adaptation astrophotography exposure moon sky"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
+    "title": "Mountain weather guide",
+    "url": "https://sky.ruhike.com/en/weather/",
+    "summary": "Why mountain forecasts err, seven key variables, valley winds and afternoon storms, cloud and fog reading, 30-30, typhoons, winter and altitude, decision thresholds.",
+    "keywords": "mountain weather forecast thunderstorm cloud fog valley wind typhoon 30-30 altitude wind chill sky"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
+    "title": "Air and health guide",
+    "url": "https://sky.ruhike.com/en/air/",
+    "summary": "US and EU AQI, PM2.5/PM10, ozone and nitrogen dioxide, inversion haze, UV, exercise at altitude, sensitive groups and using data well.",
+    "keywords": "air quality AQI PM2.5 PM10 ozone UV inversion haze altitude respiration sensitive groups sky"
+  },
+  {
+    "site": "nav",
+    "type": "nav",
+    "title": "Offline & battery guide",
+    "url": "https://nav.ruhike.com/en/offline/",
+    "summary": "What web navigation can and cannot do, airplane-mode test, phone GPS, cold and power banks, primary map and backups, caching and privacy.",
+    "keywords": "offline airplane mode battery power bank cold GPS cache privacy navigation nav"
+  },
+  {
+    "site": "nav",
+    "type": "nav",
+    "title": "GPX / KML export and import tutorial",
+    "url": "https://nav.ruhike.com/en/gpx/",
+    "summary": "Tracks, routes and waypoints, export from 2bulu/Garmin/Komoot/AllTrails, WGS84 vs GCJ-02/BD-09, import checks and troubleshooting.",
+    "keywords": "GPX KML export import track route waypoint WGS84 GCJ-02 BD-09 Garmin Komoot AllTrails navigation nav"
+  },
+  {
+    "site": "nav",
+    "type": "nav",
+    "title": "Drift, lost and rescue guide",
+    "url": "https://nav.ruhike.com/en/emergency/",
+    "summary": "60 m/35 m alerts and accuracy circle, STOP routine, emergency shelter, 110/120/112 and coordinate template, whistle and light signals, team roles and final options.",
+    "keywords": "off-track lost rescue SOS STOP 110 120 112 coordinates WGS84 whistle light hypothermia team navigation nav"
+  },
+  {
+    "site": "portal",
+    "type": "portal",
+    "title": "Start with a short trail: four-step preparation",
+    "url": "https://ruhike.com/en/start/",
+    "summary": "Pick a safe short route, read the wiki, check sky and air, set up navigation and backups — plus a 10-minute departure checklist.",
+    "keywords": "beginner start here four steps route gear weather navigation checklist first hike Ruhike"
+  },
+  {
+    "site": "portal",
+    "type": "portal",
+    "title": "Changelog and editorial standards",
+    "url": "https://ruhike.com/en/log/",
+    "summary": "Open record of launch, content expansion, writing and verification process, sources and licences, corrections and current open items.",
+    "keywords": "changelog editorial standards sources licences corrections open items launch Ruhike"
+  },
+  {
     "site": "sky",
     "type": "event",
     "title": "Quadrantids",
