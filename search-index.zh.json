@@ -1,0 +1,674 @@
+[
+  {
+    "site": "trail",
+    "type": "trail",
+    "title": "西湖标毅线",
+    "url": "https://trail.ruhike.com/trails/xihubiaoyi/",
+    "summary": "25.4 公里、八小时，把西湖群山脊背、古寺、茶山与南宋皇城遗迹串成一条完赛线。",
+    "keywords": "West Lake Biaoyi Trail xihubiaoyi china/zhejiang/hangzhou/xihu 中国 · 浙江 · 杭州 · 西湖区 gudao 古道 Ancient Trail lishi 历史人文 History & Culture simiao 寺庙道观 Temples & Shrines chayuan 茶园 Tea Gardens huanxian 环形路线 Loop Route tubu 徒步 Hiking shijie 世界文化遗产 World Heritage gudao lishi simiao chayuan huanxian tubu shijie"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
+    "title": "西湖标毅线 · 路线天气与朝霞晚霞",
+    "url": "https://sky.ruhike.com/routes/xihubiaoyi/",
+    "summary": "西湖标毅线实时天气、朝霞晚霞、观星与徒步窗口。",
+    "keywords": "西湖标毅 天气 朝霞 晚霞 观星 徒步窗口"
+  },
+  {
+    "site": "nav",
+    "type": "nav",
+    "title": "西湖标毅线 · 加密轨迹导航",
+    "url": "https://nav.ruhike.com/routes/xihubiaoyi/",
+    "summary": "用西湖标毅线真实轨迹导航：定位跟随、进度、海拔、偏航提醒与语音播报。",
+    "keywords": "西湖标毅 导航 轨迹 GPX 语音 偏航"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "户外徒步入门：从一条短线开始",
+    "url": "https://wiki.ruhike.com/basics/hikingbasics/",
+    "summary": "第一次山地徒步怎么选路线、带什么、怎么分配体力。",
+    "keywords": "hikingbasics Hiking Basics: Start with a Short Trail 入门基础 rumen tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "看懂路线难度与数据",
+    "url": "https://wiki.ruhike.com/basics/trailgrades/",
+    "summary": "距离、爬升、下降、最高海拔和 13 级难度分别意味着什么。",
+    "keywords": "trailgrades Reading Trail Grades and Stats 入门基础 rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "徒步十件必备",
+    "url": "https://wiki.ruhike.com/basics/tenessentials/",
+    "summary": "不是装备党清单，而是遇到意外时能救命的十类物品。",
+    "keywords": "tenessentials The Ten Essentials for Hiking 入门基础 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "无痕山林：七条原则怎么落地",
+    "url": "https://wiki.ruhike.com/basics/leavenotrace/",
+    "summary": "在热门山径和荒野里，怎样把对环境的打扰降到最低。",
+    "keywords": "leavenotrace Leave No Trace: Seven Principles in Practice 入门基础 ziran"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "等高线地图入门",
+    "url": "https://wiki.ruhike.com/basics/contourmaps/",
+    "summary": "从一圈圈线里看出山脊、山谷、陡坡与鞍部。",
+    "keywords": "contourmaps Reading Contour Maps 入门基础 rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "山地天气基础",
+    "url": "https://wiki.ruhike.com/basics/mountainweatherbasics/",
+    "summary": "为什么山顶风更大、云来得更快，怎样读懂预报里的关键数字。",
+    "keywords": "mountainweatherbasics Mountain Weather Basics 入门基础 rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "配速、补水与能量补给",
+    "url": "https://wiki.ruhike.com/basics/paceandfuel/",
+    "summary": "怎样在上坡不喘崩、在下坡不伤膝，以及每小时该喝多少吃什么。",
+    "keywords": "paceandfuel Pace, Hydration and Fuel 入门基础 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "第一次徒步清单：从报名到回家",
+    "url": "https://wiki.ruhike.com/basics/firsttrailchecklist/",
+    "summary": "把路线选择、装备、告知、天气与返程串成一次不出错的出发。",
+    "keywords": "firsttrailchecklist Your First Trail Checklist 入门基础 rumen qinzi"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "失温的识别与处理",
+    "url": "https://wiki.ruhike.com/safety/hypothermia/",
+    "summary": "从发抖到意识模糊，失温可能比你想的来得更快。",
+    "keywords": "hypothermia Hypothermia: Recognise and Treat 安全与急救 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "中暑与热衰竭",
+    "url": "https://wiki.ruhike.com/safety/heatillness/",
+    "summary": "高温天如何区分热衰竭与致命的热射病，以及现场怎么降温。",
+    "keywords": "heatillness Heat Exhaustion and Heat Stroke 安全与急救 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "高原反应：预防、识别与下撤",
+    "url": "https://wiki.ruhike.com/safety/altitudesickness/",
+    "summary": "从 3,000 米以上的头痛到肺水肿、脑水肿，怎样安排上升节奏。",
+    "keywords": "altitudesickness Altitude Sickness: Prevent, Recognise and Descend 安全与急救 caodian"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "雷暴与避雷：山脊上最危险的十分钟",
+    "url": "https://wiki.ruhike.com/safety/lightning/",
+    "summary": "听到雷声后该往哪躲、为什么不能蹲在树下。",
+    "keywords": "lightning Lightning and Thunderstorms on the Trail 安全与急救 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "荒野求救与求救信号",
+    "url": "https://wiki.ruhike.com/safety/emergencycall/",
+    "summary": "手机没信号时，怎样用 110/120、哨子、灯光和位置描述争取救援。",
+    "keywords": "emergencycall Calling for Help in the Wild 安全与急救 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "蛇咬伤：不要切开、不要用嘴吸",
+    "url": "https://wiki.ruhike.com/safety/snakebite/",
+    "summary": "正确的现场处理是保持安静、固定伤肢并尽快送医。",
+    "keywords": "snakebite Snake Bites: Do Not Cut or Suck 安全与急救 zhulin"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "扭伤、抽筋与疑似骨折",
+    "url": "https://wiki.ruhike.com/safety/sprainsfractures/",
+    "summary": "下山脚踝一扭，怎么判断还能不能走、如何固定与求援。",
+    "keywords": "sprainsfractures Sprains, Cramps and Suspected Fractures 安全与急救 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "出血与外伤包扎",
+    "url": "https://wiki.ruhike.com/safety/bleedingwounds/",
+    "summary": "直接压迫是最重要的止血动作；学会清洁、覆盖与何时用止血带。",
+    "keywords": "bleedingwounds Bleeding and Wound Care 安全与急救 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "蜱虫、蚊虫与蜂蜇",
+    "url": "https://wiki.ruhike.com/safety/ticksinsects/",
+    "summary": "从长袖长裤到正确拔蜱，减少叮咬与过敏风险。",
+    "keywords": "ticksinsects Ticks, Insects and Bee Stings 安全与急救 zhulin caodian"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "过河与山洪：水看着不深，也可能站不住",
+    "url": "https://wiki.ruhike.com/safety/rivercrossing/",
+    "summary": "判断水流、选择过河点，以及暴雨后立刻远离溪谷。",
+    "keywords": "rivercrossing River Crossing and Flash Floods 安全与急救 suxi pubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "迷路后怎么办：停下来，比走对更重要",
+    "url": "https://wiki.ruhike.com/safety/lostinwild/",
+    "summary": "发现走错路时，如何用 STOP 原则、原路返回与信号求援。",
+    "keywords": "lostinwild Lost in the Wild: Stop Before You Make It Worse 安全与急救 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "夜行与头灯：把天黑当成计划的一部分",
+    "url": "https://wiki.ruhike.com/safety/nighthiking/",
+    "summary": "头灯选型、备用电源、夜间辨路与结伴节奏。",
+    "keywords": "nighthiking Night Hiking and Headlamps 安全与急救 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "三层穿衣法：排汗、保暖、防护",
+    "url": "https://wiki.ruhike.com/gear/layering/",
+    "summary": "为什么棉质内衣最危险，以及每层该怎么选、怎么穿脱。",
+    "keywords": "layering The Three-Layer System 装备与面料 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "防水透湿膜：ePTFE、TPU 与 PU 的区别",
+    "url": "https://wiki.ruhike.com/gear/waterproofmembranes/",
+    "summary": "冲锋衣最核心的材料层，决定防风、防水与透湿上限。",
+    "keywords": "waterproofmembranes Waterproof Breathable Membranes: ePTFE, TPU and PU 装备与面料 rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "DWR、10K/20K 与 RET：防水透湿参数怎么读",
+    "url": "https://wiki.ruhike.com/gear/dwrratings/",
+    "summary": "泼水、耐水压与透湿阻力是三个不同概念，别被营销数字绕晕。",
+    "keywords": "dwrratings DWR, 10K/20K and RET: Reading Waterproof and Breathability Numbers 装备与面料 rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "羽绒、蓬松度与 PrimaLoft：湿冷环境怎么选",
+    "url": "https://wiki.ruhike.com/gear/downsynthetics/",
+    "summary": "蓬松度、充绒量、含绒量与合成保暖材料的真实差异。",
+    "keywords": "downsynthetics Down, Fill Power and PrimaLoft: Choosing for Wet Cold 装备与面料 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "抓绒与 Polartec：保暖中层的正确打开方式",
+    "url": "https://wiki.ruhike.com/gear/fleecepolartec/",
+    "summary": "抓绒不防风也不防水，为什么仍是徒步最实用的中层之一。",
+    "keywords": "fleecepolartec Fleece and Polartec: Getting the Mid Layer Right 装备与面料 rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "徒步鞋、鞋底与防水袜",
+    "url": "https://wiki.ruhike.com/gear/footwear/",
+    "summary": "中高帮、鞋底硬度、防水膜与袜子如何共同保护脚。",
+    "keywords": "footwear Hiking Footwear, Soles and Waterproof Socks 装备与面料 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "登山杖的选择与使用",
+    "url": "https://wiki.ruhike.com/gear/trekkingpoles/",
+    "summary": "长度、锁扣、杖尖与腕带，怎样真正分担膝盖压力。",
+    "keywords": "trekkingpoles Trekking Poles: Choose and Use 装备与面料 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "背包、背负系统与打包",
+    "url": "https://wiki.ruhike.com/gear/backpacks/",
+    "summary": "容量、背长、肩带腰带的重量转移，以及如何装得更稳更轻。",
+    "keywords": "backpacks Backpacks, Carry Systems and Packing 装备与面料 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "硬壳面料结构：2L、2.5L 与 3L",
+    "url": "https://wiki.ruhike.com/gear/membraneconstruction/",
+    "summary": "防水膜只是中间层，外层面料、内衬与压胶工艺才决定耐穿度与手感。",
+    "keywords": "membraneconstruction Shell Fabric Construction: 2L, 2.5L and 3L 装备与面料 mianliao zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "排汗层面料：美丽奴、聚酯与尼龙怎么选",
+    "url": "https://wiki.ruhike.com/gear/baselayerfabric/",
+    "summary": "贴身穿的面料决定汗液能否离开皮肤，以及你停下来的那一刻会不会发冷。",
+    "keywords": "baselayerfabric Base Layer Fabrics: Merino, Polyester and Nylon 装备与面料 mianliao zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "保暖填充：羽绒、合成棉与气凝胶",
+    "url": "https://wiki.ruhike.com/gear/insulationfabric/",
+    "summary": "同样重量下谁更暖？湿了以后谁还能用？看懂填充才能带对保暖层。",
+    "keywords": "insulationfabric Insulation Fill: Down, Synthetic and Aerogel 装备与面料 zhuangbei mianliao"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "冲锋衣洗护与 DWR 恢复",
+    "url": "https://wiki.ruhike.com/gear/waterproofcare/",
+    "summary": "外层吸水、淋雨变冷不一定漏水；正确清洗和烘干能恢复大部分性能。",
+    "keywords": "waterproofcare Washing a Rain Shell and Restoring DWR 装备与面料 mianliao zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "睡袋温标、R 值与睡眠系统",
+    "url": "https://wiki.ruhike.com/gear/sleepingsystems/",
+    "summary": "舒适温度、极限温度、充绒量与睡垫 R 值：别再把“抗零下 10 度”当成实际保暖。",
+    "keywords": "sleepingsystems Sleeping Bag Ratings, R-Values and Your Sleep System 装备与面料 zhuangbei mianliao"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "头灯：亮度、续航与夜行照明",
+    "url": "https://wiki.ruhike.com/gear/headlamps/",
+    "summary": "200 流明和 600 流明差在哪？如何避免关键时刻没电？",
+    "keywords": "headlamps Headlamps: Output, Runtime and Night Lighting 装备与面料 zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "野外饮水净化：过滤、煮沸与化学",
+    "url": "https://wiki.ruhike.com/gear/watertreatment/",
+    "summary": "山泉水看着清，不代表没有贾第虫、隐孢子虫和细菌；不同方法针对不同病原体。",
+    "keywords": "watertreatment Backcountry Water Treatment: Filter, Boil and Chemicals 装备与面料 zhuangbei anquan"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "轻量化：基础重量、背负与取舍",
+    "url": "https://wiki.ruhike.com/gear/packweight/",
+    "summary": "轻量化不是把装备减到危险，而是把每一克花在真正提高安全与体验的地方。",
+    "keywords": "packweight Pack Weight: Base Weight, Carrying and Trade-offs 装备与面料 zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "GPS 与离线轨迹导航",
+    "url": "https://wiki.ruhike.com/skills/gpsnavigation/",
+    "summary": "手机 GPS 怎么用、轨迹怎么离线保存、偏航后如何回到航线。",
+    "keywords": "gpsnavigation GPS and Offline Track Navigation 技能与导航 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "指北针与地图配合",
+    "url": "https://wiki.ruhike.com/skills/compassmap/",
+    "summary": "磁偏角、方位角与后方交会：没有手机也能确定方向和位置。",
+    "keywords": "compassmap Compass and Map Together 技能与导航 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "看懂山地天气预报",
+    "url": "https://wiki.ruhike.com/skills/readingmountainweather/",
+    "summary": "把天气 App 的降水、风、云量、能见度读成“几点出发、几点撤”。",
+    "keywords": "readingmountainweather Reading a Mountain Forecast Like a Local 技能与导航 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "涉溪与岩石攀爬：保持三点接触",
+    "url": "https://wiki.ruhike.com/skills/streamscrambling/",
+    "summary": "溪石湿滑、青苔与松动岩块怎么走，以及哪些地方不该上。",
+    "keywords": "streamscrambling Stream Walking and Scrambling: Three Points of Contact 技能与导航 suxi panyan"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "下坡技巧与护膝",
+    "url": "https://wiki.ruhike.com/skills/descending/",
+    "summary": "长下坡为什么最伤膝，小步、重心与登山杖怎样配合。",
+    "keywords": "descending Descending Technique and Knee Care 技能与导航 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "紧急庇护所与保温毯",
+    "url": "https://wiki.ruhike.com/skills/emergencyshelter/",
+    "summary": "受伤或天气突变时，怎样用救生毯、树枝与地形搭一个救命角落。",
+    "keywords": "emergencyshelter Emergency Shelter and the Space Blanket 技能与导航 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "结伴出行与团队分工",
+    "url": "https://wiki.ruhike.com/skills/groupleadership/",
+    "summary": "队伍不是“一起走”就行：收队、领队、领航与配速如何约定。",
+    "keywords": "groupleadership Group Hiking and Team Roles 技能与导航 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "户外摄影光线与黄金时刻",
+    "url": "https://wiki.ruhike.com/skills/photography/",
+    "summary": "日出日落、蓝调与山脊云海，怎样提前算好光线和机位。",
+    "keywords": "photography Outdoor Photography: Light and Golden Hours 技能与导航 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "路线规划：把时间、爬升与撤退点写清楚",
+    "url": "https://wiki.ruhike.com/planning/routeplanning/",
+    "summary": "用“节点化”方式做一份自己能执行的行程计划。",
+    "keywords": "routeplanning Route Planning: Time, Ascent and Bail-Out Points 路线规划 tubu rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "饮水与食物计划",
+    "url": "https://wiki.ruhike.com/planning/waterfoodplan/",
+    "summary": "按时长、强度、气温与补给点计算带多少水、多少热量。",
+    "keywords": "waterfoodplan Water and Food Planning 路线规划 tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "多日徒步与背包露营",
+    "url": "https://wiki.ruhike.com/planning/multidaytrip/",
+    "summary": "从一日徒步到过夜：装备、负重、营地与补给安排的关键差异。",
+    "keywords": "multidaytrip Multi-Day Hiking and Backpacking 路线规划 changxian"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "行前风险评估与应急预案",
+    "url": "https://wiki.ruhike.com/planning/riskassessment/",
+    "summary": "出发前用一张表问自己：可能出什么事、怎么避免、出了怎么办。",
+    "keywords": "riskassessment Risk Assessment and Emergency Plan 路线规划 tubu"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "柴古唐斯·括苍越野赛",
+    "url": "https://race.ruhike.com/races/chaitangsi/",
+    "summary": "浙东括苍山脉的经典山地越野，以连续爬升、原始林道与技术下坡著称。",
+    "keywords": "chaitangsi Chai Gu Tang Si Kuocang Ultra 中国 · 浙江 · 台州"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "宁海越野挑战赛",
+    "url": "https://race.ruhike.com/races/ninghai/",
+    "summary": "宁海山地与古村落、竹林、溪谷相连，赛道流畅且补给文化成熟。",
+    "keywords": "ninghai Ninghai Ultra Challenge 中国 · 浙江 · 宁波宁海"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "莫干山跑山赛",
+    "url": "https://race.ruhike.com/races/moganshan/",
+    "summary": "竹林、茶园与民国别墅群之间的技术型中长距离山地跑。",
+    "keywords": "moganshan Moganshan Trail Run 中国 · 浙江 · 湖州德清"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "江南百英里",
+    "url": "https://race.ruhike.com/races/jiangnan100/",
+    "summary": "江南丘陵与古镇交错的长距离越野，主打百英里完赛体验。",
+    "keywords": "jiangnan100 Jiangnan 100 Miles 中国 · 浙江 · 宁波"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "崇礼168超级越野赛",
+    "url": "https://race.ruhike.com/races/chongli168/",
+    "summary": "冬奥滑雪山地上的长距离越野，夏季高山草甸与冬季雪景对比鲜明。",
+    "keywords": "chongli168 Chongli 168 Ultra Trail 中国 · 河北 · 张家口崇礼"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "北京TNF100越野赛",
+    "url": "https://race.ruhike.com/races/beijingtnf100/",
+    "summary": "北京西山与长城遗迹之间的经典城市周边越野，是中国越野跑的启蒙赛事之一。",
+    "keywords": "beijingtnf100 Beijing TNF100 中国 · 北京"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "武功山越野赛",
+    "url": "https://race.ruhike.com/races/wugongshan/",
+    "summary": "高山草甸与云海之上奔跑，天气变化极快，是国内最具辨识度的山脊赛道之一。",
+    "keywords": "wugongshan Wugongshan Trail Race 中国 · 江西 · 萍乡"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "阳朔110越野赛",
+    "url": "https://race.ruhike.com/races/yangshuo110/",
+    "summary": "喀斯特峰林、漓江支流与田园村道之间的技术越野。",
+    "keywords": "yangshuo110 Yangshuo 110 Trail 中国 · 广西 · 桂林阳朔"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "大连100越野赛",
+    "url": "https://race.ruhike.com/races/dalian100/",
+    "summary": "山海相连的海滨山地越野，海岸悬崖与山脊步道交替。",
+    "keywords": "dalian100 Dalian 100 Trail Race 中国 · 辽宁 · 大连"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "四姑娘山超级越野跑",
+    "url": "https://race.ruhike.com/races/siguniang/",
+    "summary": "川西高海拔雪山与草甸之间，风景壮丽但海拔与天气是最大变量。",
+    "keywords": "siguniang Siguniang Mountain Ultra 中国 · 四川 · 阿坝"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "梅里100极限越野赛",
+    "url": "https://race.ruhike.com/races/meili100/",
+    "summary": "梅里雪山脚下的高海拔山地越野，海拔高、落差大、景观震撼。",
+    "keywords": "meili100 Meili 100 Ultra 中国 · 云南 · 迪庆"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "香港100越野赛",
+    "url": "https://race.ruhike.com/races/hk100/",
+    "summary": "麦理浩径沿线的标志性百公里赛事，海滨、沙滩、山脊与城市近郊相接。",
+    "keywords": "hk100 Hong Kong 100 Ultra Marathon 中国 · 香港"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "大屿山越野赛 TransLantau",
+    "url": "https://race.ruhike.com/races/translantau/",
+    "summary": "大屿山岛的山海步道与渔村，凤凰山、大澳与海滩构成多样景观。",
+    "keywords": "translantau TransLantau 中国 · 香港 · 大屿山"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "环勃朗峰越野赛 UTMB",
+    "url": "https://race.ruhike.com/races/utmb/",
+    "summary": "环绕勃朗峰三国的百英里世界锦标赛，被誉为越野跑殿堂级赛事。",
+    "keywords": "utmb UTMB — Ultra-Trail du Mont-Blanc 世界 · 欧洲 · 法国 / 意大利 / 瑞士"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "CCC 库马约尔-霞慕尼-库马约尔",
+    "url": "https://race.ruhike.com/races/ccc/",
+    "summary": "UTMB 周的核心百公里组别，从意大利库马约尔出发，经瑞士尚佩到霞慕尼。",
+    "keywords": "ccc CCC — Courmayeur Champex Chamonix 世界 · 欧洲 · 法国 / 意大利 / 瑞士"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "OCC 奥西耶尔-霞慕尼",
+    "url": "https://race.ruhike.com/races/occ/",
+    "summary": "UTMB 周的 50 公里级组别，从瑞士奥西耶尔翻山到霞慕尼，节奏快、竞争激烈。",
+    "keywords": "occ OCC — Orsières Champex Chamonix 世界 · 欧洲 · 瑞士 / 法国"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "环富士山越野赛 UTMF",
+    "url": "https://race.ruhike.com/races/utmf/",
+    "summary": "环绕富士山的百英里赛事，日本山野文化与富士山景观结合。",
+    "keywords": "utmf Ultra-Trail Mt. Fuji (UTMF) 世界 · 亚洲 · 日本"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "西部100英里耐力赛",
+    "url": "https://race.ruhike.com/races/westernstates/",
+    "summary": "世界上历史最悠久的百英里越野赛，从奥林匹克谷跑到奥本。",
+    "keywords": "westernstates Western States 100-Mile Endurance Run 世界 · 北美洲 · 美国"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "硬石100英里耐力赛",
+    "url": "https://race.ruhike.com/races/hardrock100/",
+    "summary": "科罗拉多圣胡安山脉的高海拔百英里，以技术、海拔与偏僻著称。",
+    "keywords": "hardrock100 Hardrock 100 Endurance Run 世界 · 北美洲 · 美国"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "拉瓦雷多超级越野赛",
+    "url": "https://race.ruhike.com/races/lavaredo/",
+    "summary": "意大利多洛米蒂山区的经典越野，经过三峰山脚下与绝美石灰岩山峰。",
+    "keywords": "lavaredo Lavaredo Ultra Trail 世界 · 欧洲 · 意大利"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "特兰斯武尔卡尼亚越野赛",
+    "url": "https://race.ruhike.com/races/transvulcania/",
+    "summary": "加那利群岛拉帕尔马火山岛上的越野赛，从火山到海平面的巨大落差。",
+    "keywords": "transvulcania Transvulcania Ultratrail 世界 · 欧洲 · 西班牙 · 拉帕尔马"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "澳大利亚超级越野赛 Ultra-Trail Australia",
+    "url": "https://race.ruhike.com/races/uta/",
+    "summary": "蓝山国家公园的百公里越野，悬崖、桉树林与瀑布步道相连。",
+    "keywords": "uta Ultra-Trail Australia 世界 · 大洋洲 · 澳大利亚"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "塔拉威拉超级马拉松",
+    "url": "https://race.ruhike.com/races/tarawera/",
+    "summary": "新西兰罗托鲁瓦湖群与原生森林之间的越野，地热、湖泊与毛利文化交织。",
+    "keywords": "tarawera Tarawera Ultramarathon 世界 · 大洋洲 · 新西兰"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "开普敦超级越野赛",
+    "url": "https://race.ruhike.com/races/utct/",
+    "summary": "桌山与开普半岛山海之间的越野，风景壮丽、地形多样。",
+    "keywords": "utct Ultra-Trail Cape Town 世界 · 非洲 · 南非"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "瓦尔达兰超级越野赛",
+    "url": "https://race.ruhike.com/races/valdaran/",
+    "summary": "比利牛斯山瓦尔达兰山谷的高山越野，技术性强、夜景与山谷氛围浓厚。",
+    "keywords": "valdaran Val d’Aran by UTMB 世界 · 欧洲 · 西班牙 · 比利牛斯"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "象限仪座流星雨",
+    "url": "https://sky.ruhike.com/events/quadrantids/",
+    "summary": "年度前几的强流星雨之一，极大期非常短，通常只有几个小时；北半球冬季夜里辐射点较低，后半夜更有利。",
+    "keywords": "流星雨 天象 牧夫座"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "天琴座流星雨",
+    "url": "https://sky.ruhike.com/events/lyrids/",
+    "summary": "记录最悠久的流星雨之一，流量不大但偶有亮流星；辐射点在春季前半夜升起，天黑后就能开始观测。",
+    "keywords": "流星雨 天象 天琴座"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "宝瓶座 η 流星雨",
+    "url": "https://sky.ruhike.com/events/etaaquariids/",
+    "summary": "源自哈雷彗星的流星尘，流星速度快、常留下短暂余迹；北半球辐射点后半夜才升起，南半球观测条件更好。",
+    "keywords": "流星雨 天象 宝瓶座"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "英仙座流星雨",
+    "url": "https://sky.ruhike.com/events/perseids/",
+    "summary": "北半球最受欢迎的夏季流星雨，来自斯威夫特–塔特尔彗星；峰值稳定、流星数量多，辐射点整夜升高。",
+    "keywords": "流星雨 天象 英仙座"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "猎户座流星雨",
+    "url": "https://sky.ruhike.com/events/orionids/",
+    "summary": "同样来自哈雷彗星，峰值持续时间较长；流星数量中等，但高速流星常留下肉眼可见的余迹。",
+    "keywords": "流星雨 天象 猎户座"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "狮子座流星雨",
+    "url": "https://sky.ruhike.com/events/leonids/",
+    "summary": "以 1966 年流星暴闻名的流星雨；平常年份流量不高，但流星速度极快，偶尔会出现亮流星。",
+    "keywords": "流星雨 天象 狮子座"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "双子座流星雨",
+    "url": "https://sky.ruhike.com/events/geminids/",
+    "summary": "年度最强流星雨之一，来自小行星法厄同的碎屑；速度较慢、亮流星多，辐射点在冬夜很早升起，适合大众观测。",
+    "keywords": "流星雨 天象 双子座"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "小熊座流星雨",
+    "url": "https://sky.ruhike.com/events/ursids/",
+    "summary": "靠近冬至的小流量流星雨，辐射点在北天极附近整夜不落；适合顺路观测，不必专程守候。",
+    "keywords": "流星雨 天象 小熊座"
+  }
+]

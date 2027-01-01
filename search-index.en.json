@@ -1,0 +1,674 @@
+[
+  {
+    "site": "trail",
+    "type": "trail",
+    "title": "West Lake Biaoyi Trail",
+    "url": "https://trail.ruhike.com/en/trails/xihubiaoyi/",
+    "summary": "25.4 km and eight hours along the spine of West Lake’s hills — temples, tea ridges and Southern Song heritage in one traverse.",
+    "keywords": "西湖标毅线 xihubiaoyi china/zhejiang/hangzhou/xihu China · Zhejiang · Hangzhou · Xihu gudao 古道 Ancient Trail lishi 历史人文 History & Culture simiao 寺庙道观 Temples & Shrines chayuan 茶园 Tea Gardens huanxian 环形路线 Loop Route tubu 徒步 Hiking shijie 世界文化遗产 World Heritage gudao lishi simiao chayuan huanxian tubu shijie"
+  },
+  {
+    "site": "sky",
+    "type": "sky",
+    "title": "West Lake Biaoyi Trail · route sky & glow",
+    "url": "https://sky.ruhike.com/en/routes/xihubiaoyi/",
+    "summary": "Live weather, sunset and sunrise glow, stargazing and hiking windows for West Lake Biaoyi.",
+    "keywords": "West Lake Biaoyi weather glow stargazing hiking window"
+  },
+  {
+    "site": "nav",
+    "type": "nav",
+    "title": "West Lake Biaoyi Trail · encrypted track nav",
+    "url": "https://nav.ruhike.com/en/routes/xihubiaoyi/",
+    "summary": "Navigate West Lake Biaoyi with live position, progress, altitude, off-track alerts and voice prompts.",
+    "keywords": "West Lake Biaoyi navigation track GPX off-track voice"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Hiking Basics: Start with a Short Trail",
+    "url": "https://wiki.ruhike.com/en/basics/hikingbasics/",
+    "summary": "How to choose a first trail, what to carry and how to pace yourself.",
+    "keywords": "hikingbasics 户外徒步入门：从一条短线开始 Basics rumen tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Reading Trail Grades and Stats",
+    "url": "https://wiki.ruhike.com/en/basics/trailgrades/",
+    "summary": "What distance, ascent, descent, altitude and the 13-level grade actually mean.",
+    "keywords": "trailgrades 看懂路线难度与数据 Basics rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "The Ten Essentials for Hiking",
+    "url": "https://wiki.ruhike.com/en/basics/tenessentials/",
+    "summary": "Not a gear-flex list — ten categories that keep a mishap from becoming an emergency.",
+    "keywords": "tenessentials 徒步十件必备 Basics tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Leave No Trace: Seven Principles in Practice",
+    "url": "https://wiki.ruhike.com/en/basics/leavenotrace/",
+    "summary": "How to minimise your impact on popular trails and fragile wild places.",
+    "keywords": "leavenotrace 无痕山林：七条原则怎么落地 Basics ziran"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Reading Contour Maps",
+    "url": "https://wiki.ruhike.com/en/basics/contourmaps/",
+    "summary": "See ridges, valleys, steep slopes and saddles from the lines on a map.",
+    "keywords": "contourmaps 等高线地图入门 Basics rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Mountain Weather Basics",
+    "url": "https://wiki.ruhike.com/en/basics/mountainweatherbasics/",
+    "summary": "Why summits are windier and clouds build faster — and which forecast numbers matter.",
+    "keywords": "mountainweatherbasics 山地天气基础 Basics rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Pace, Hydration and Fuel",
+    "url": "https://wiki.ruhike.com/en/basics/paceandfuel/",
+    "summary": "How to avoid blowing up on climbs and wrecking knees on descents — and how much to drink and eat.",
+    "keywords": "paceandfuel 配速、补水与能量补给 Basics tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Your First Trail Checklist",
+    "url": "https://wiki.ruhike.com/en/basics/firsttrailchecklist/",
+    "summary": "Tie route choice, kit, check-in, weather and return into one reliable first day out.",
+    "keywords": "firsttrailchecklist 第一次徒步清单：从报名到回家 Basics rumen qinzi"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Hypothermia: Recognise and Treat",
+    "url": "https://wiki.ruhike.com/en/safety/hypothermia/",
+    "summary": "From shivering to confusion — hypothermia can arrive faster than you expect.",
+    "keywords": "hypothermia 失温的识别与处理 Safety & First Aid tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Heat Exhaustion and Heat Stroke",
+    "url": "https://wiki.ruhike.com/en/safety/heatillness/",
+    "summary": "Tell heat exhaustion from life-threatening heat stroke and cool the person down on scene.",
+    "keywords": "heatillness 中暑与热衰竭 Safety & First Aid tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Altitude Sickness: Prevent, Recognise and Descend",
+    "url": "https://wiki.ruhike.com/en/safety/altitudesickness/",
+    "summary": "From headache above 3,000 m to pulmonary or cerebral oedema — how to pace ascent.",
+    "keywords": "altitudesickness 高原反应：预防、识别与下撤 Safety & First Aid caodian"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Lightning and Thunderstorms on the Trail",
+    "url": "https://wiki.ruhike.com/en/safety/lightning/",
+    "summary": "Where to go once thunder starts — and why crouching under a tree is a bad idea.",
+    "keywords": "lightning 雷暴与避雷：山脊上最危险的十分钟 Safety & First Aid tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Calling for Help in the Wild",
+    "url": "https://wiki.ruhike.com/en/safety/emergencycall/",
+    "summary": "When signal fails, use 110/120, whistles, light and precise location details to get help.",
+    "keywords": "emergencycall 荒野求救与求救信号 Safety & First Aid tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Snake Bites: Do Not Cut or Suck",
+    "url": "https://wiki.ruhike.com/en/safety/snakebite/",
+    "summary": "The right field care is calm, immobilise the limb and get to hospital fast.",
+    "keywords": "snakebite 蛇咬伤：不要切开、不要用嘴吸 Safety & First Aid zhulin"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Sprains, Cramps and Suspected Fractures",
+    "url": "https://wiki.ruhike.com/en/safety/sprainsfractures/",
+    "summary": "An ankle rolls on a descent — can they walk, how to immobilise and when to call for help.",
+    "keywords": "sprainsfractures 扭伤、抽筋与疑似骨折 Safety & First Aid tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Bleeding and Wound Care",
+    "url": "https://wiki.ruhike.com/en/safety/bleedingwounds/",
+    "summary": "Direct pressure is the key move — clean, cover and know when a tourniquet is needed.",
+    "keywords": "bleedingwounds 出血与外伤包扎 Safety & First Aid tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Ticks, Insects and Bee Stings",
+    "url": "https://wiki.ruhike.com/en/safety/ticksinsects/",
+    "summary": "From long sleeves to correct tick removal — cutting bite and allergy risk.",
+    "keywords": "ticksinsects 蜱虫、蚊虫与蜂蜇 Safety & First Aid zhulin caodian"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "River Crossing and Flash Floods",
+    "url": "https://wiki.ruhike.com/en/safety/rivercrossing/",
+    "summary": "Judge flow, choose a crossing point and leave the valley immediately after rain.",
+    "keywords": "rivercrossing 过河与山洪：水看着不深，也可能站不住 Safety & First Aid suxi pubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Lost in the Wild: Stop Before You Make It Worse",
+    "url": "https://wiki.ruhike.com/en/safety/lostinwild/",
+    "summary": "When the route disappears, use STOP, backtrack and signal for help.",
+    "keywords": "lostinwild 迷路后怎么办：停下来，比走对更重要 Safety & First Aid tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Night Hiking and Headlamps",
+    "url": "https://wiki.ruhike.com/en/safety/nighthiking/",
+    "summary": "Headlamp choice, backup power, route finding at night and group pacing.",
+    "keywords": "nighthiking 夜行与头灯：把天黑当成计划的一部分 Safety & First Aid tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "The Three-Layer System",
+    "url": "https://wiki.ruhike.com/en/gear/layering/",
+    "summary": "Why cotton next to skin is risky, and how to choose and adjust each layer.",
+    "keywords": "layering 三层穿衣法：排汗、保暖、防护 Gear & Fabrics tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Waterproof Breathable Membranes: ePTFE, TPU and PU",
+    "url": "https://wiki.ruhike.com/en/gear/waterproofmembranes/",
+    "summary": "The core layer of a hardshell — windproof, waterproof and sweat vapour transmission.",
+    "keywords": "waterproofmembranes 防水透湿膜：ePTFE、TPU 与 PU 的区别 Gear & Fabrics rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "DWR, 10K/20K and RET: Reading Waterproof and Breathability Numbers",
+    "url": "https://wiki.ruhike.com/en/gear/dwrratings/",
+    "summary": "DWR, hydrostatic head and vapour resistance are three different things — do not mix them up.",
+    "keywords": "dwrratings DWR、10K/20K 与 RET：防水透湿参数怎么读 Gear & Fabrics rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Down, Fill Power and PrimaLoft: Choosing for Wet Cold",
+    "url": "https://wiki.ruhike.com/en/gear/downsynthetics/",
+    "summary": "The real differences between fill power, fill weight, down content and synthetic insulation.",
+    "keywords": "downsynthetics 羽绒、蓬松度与 PrimaLoft：湿冷环境怎么选 Gear & Fabrics tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Fleece and Polartec: Getting the Mid Layer Right",
+    "url": "https://wiki.ruhike.com/en/gear/fleecepolartec/",
+    "summary": "Fleece is neither windproof nor waterproof — yet it remains one of hiking’s most useful mid layers.",
+    "keywords": "fleecepolartec 抓绒与 Polartec：保暖中层的正确打开方式 Gear & Fabrics rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Hiking Footwear, Soles and Waterproof Socks",
+    "url": "https://wiki.ruhike.com/en/gear/footwear/",
+    "summary": "How cut, sole stiffness, membranes and socks work together to protect your feet.",
+    "keywords": "footwear 徒步鞋、鞋底与防水袜 Gear & Fabrics tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Trekking Poles: Choose and Use",
+    "url": "https://wiki.ruhike.com/en/gear/trekkingpoles/",
+    "summary": "Length, locks, tips and straps — how poles actually take load off your knees.",
+    "keywords": "trekkingpoles 登山杖的选择与使用 Gear & Fabrics tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Backpacks, Carry Systems and Packing",
+    "url": "https://wiki.ruhike.com/en/gear/backpacks/",
+    "summary": "Volume, torso length, load transfer to the hip belt — and how to pack lighter and more stable.",
+    "keywords": "backpacks 背包、背负系统与打包 Gear & Fabrics tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Shell Fabric Construction: 2L, 2.5L and 3L",
+    "url": "https://wiki.ruhike.com/en/gear/membraneconstruction/",
+    "summary": "The membrane is only the middle layer; face fabric, liner and seam sealing decide durability and feel.",
+    "keywords": "membraneconstruction 硬壳面料结构：2L、2.5L 与 3L Gear & Fabrics mianliao zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Base Layer Fabrics: Merino, Polyester and Nylon",
+    "url": "https://wiki.ruhike.com/en/gear/baselayerfabric/",
+    "summary": "The layer against your skin decides whether sweat leaves your skin — and whether you chill when you stop.",
+    "keywords": "baselayerfabric 排汗层面料：美丽奴、聚酯与尼龙怎么选 Gear & Fabrics mianliao zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Insulation Fill: Down, Synthetic and Aerogel",
+    "url": "https://wiki.ruhike.com/en/gear/insulationfabric/",
+    "summary": "Which is warmer for the weight, and which still works wet? Understand fill before choosing your warm layer.",
+    "keywords": "insulationfabric 保暖填充：羽绒、合成棉与气凝胶 Gear & Fabrics zhuangbei mianliao"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Washing a Rain Shell and Restoring DWR",
+    "url": "https://wiki.ruhike.com/en/gear/waterproofcare/",
+    "summary": "A wetting-out shell does not necessarily leak; correct washing and drying restore most performance.",
+    "keywords": "waterproofcare 冲锋衣洗护与 DWR 恢复 Gear & Fabrics mianliao zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Sleeping Bag Ratings, R-Values and Your Sleep System",
+    "url": "https://wiki.ruhike.com/en/gear/sleepingsystems/",
+    "summary": "Comfort, limit, fill and pad R-value: stop reading “rated to −10°C” as real warmth.",
+    "keywords": "sleepingsystems 睡袋温标、R 值与睡眠系统 Gear & Fabrics zhuangbei mianliao"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Headlamps: Output, Runtime and Night Lighting",
+    "url": "https://wiki.ruhike.com/en/gear/headlamps/",
+    "summary": "What is the difference between 200 and 600 lumens — and how do you avoid a dead battery at the worst moment?",
+    "keywords": "headlamps 头灯：亮度、续航与夜行照明 Gear & Fabrics zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Backcountry Water Treatment: Filter, Boil and Chemicals",
+    "url": "https://wiki.ruhike.com/en/gear/watertreatment/",
+    "summary": "Clear mountain water can still carry Giardia, Cryptosporidium and bacteria — each method targets different pathogens.",
+    "keywords": "watertreatment 野外饮水净化：过滤、煮沸与化学 Gear & Fabrics zhuangbei anquan"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Pack Weight: Base Weight, Carrying and Trade-offs",
+    "url": "https://wiki.ruhike.com/en/gear/packweight/",
+    "summary": "Ultralight is not stripping safety away; it is spending every gram where it improves safety and experience.",
+    "keywords": "packweight 轻量化：基础重量、背负与取舍 Gear & Fabrics zhuangbei"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "GPS and Offline Track Navigation",
+    "url": "https://wiki.ruhike.com/en/skills/gpsnavigation/",
+    "summary": "How to use phone GPS, save tracks offline and rejoin the route if you drift.",
+    "keywords": "gpsnavigation GPS 与离线轨迹导航 Skills & Navigation tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Compass and Map Together",
+    "url": "https://wiki.ruhike.com/en/skills/compassmap/",
+    "summary": "Declination, bearings and resection — fix direction and position without a phone.",
+    "keywords": "compassmap 指北针与地图配合 Skills & Navigation tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Reading a Mountain Forecast Like a Local",
+    "url": "https://wiki.ruhike.com/en/skills/readingmountainweather/",
+    "summary": "Turn forecast numbers into a departure time and a turnaround time.",
+    "keywords": "readingmountainweather 看懂山地天气预报 Skills & Navigation tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Stream Walking and Scrambling: Three Points of Contact",
+    "url": "https://wiki.ruhike.com/en/skills/streamscrambling/",
+    "summary": "Slick stream rock, moss and loose blocks — how to move and where not to go.",
+    "keywords": "streamscrambling 涉溪与岩石攀爬：保持三点接触 Skills & Navigation suxi panyan"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Descending Technique and Knee Care",
+    "url": "https://wiki.ruhike.com/en/skills/descending/",
+    "summary": "Why long descents hurt knees, and how short steps, posture and poles help.",
+    "keywords": "descending 下坡技巧与护膝 Skills & Navigation tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Emergency Shelter and the Space Blanket",
+    "url": "https://wiki.ruhike.com/en/skills/emergencyshelter/",
+    "summary": "How to build a life-saving shelter with a blanket, branches and terrain after injury or a turn in weather.",
+    "keywords": "emergencyshelter 紧急庇护所与保温毯 Skills & Navigation tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Group Hiking and Team Roles",
+    "url": "https://wiki.ruhike.com/en/skills/groupleadership/",
+    "summary": "A team is more than walking together: agree on leader, navigator, sweep and pace.",
+    "keywords": "groupleadership 结伴出行与团队分工 Skills & Navigation tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Outdoor Photography: Light and Golden Hours",
+    "url": "https://wiki.ruhike.com/en/skills/photography/",
+    "summary": "Sunrise, sunset, blue hour and cloud seas — plan light and position ahead.",
+    "keywords": "photography 户外摄影光线与黄金时刻 Skills & Navigation tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Route Planning: Time, Ascent and Bail-Out Points",
+    "url": "https://wiki.ruhike.com/en/planning/routeplanning/",
+    "summary": "Build an executable plan by breaking the day into checkpoints.",
+    "keywords": "routeplanning 路线规划：把时间、爬升与撤退点写清楚 Trip Planning tubu rumen"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Water and Food Planning",
+    "url": "https://wiki.ruhike.com/en/planning/waterfoodplan/",
+    "summary": "Calculate litres and calories from duration, effort, heat and available supplies.",
+    "keywords": "waterfoodplan 饮水与食物计划 Trip Planning tubu"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Multi-Day Hiking and Backpacking",
+    "url": "https://wiki.ruhike.com/en/planning/multidaytrip/",
+    "summary": "From day hike to overnight: gear, load, campsite and resupply differences.",
+    "keywords": "multidaytrip 多日徒步与背包露营 Trip Planning changxian"
+  },
+  {
+    "site": "wiki",
+    "type": "wiki",
+    "title": "Risk Assessment and Emergency Plan",
+    "url": "https://wiki.ruhike.com/en/planning/riskassessment/",
+    "summary": "Before leaving, ask on one page: what could go wrong, how to prevent it and what to do.",
+    "keywords": "riskassessment 行前风险评估与应急预案 Trip Planning tubu"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Chai Gu Tang Si Kuocang Ultra",
+    "url": "https://race.ruhike.com/en/races/chaitangsi/",
+    "summary": "A classic mountain ultra in the Kuocang range of eastern Zhejiang, known for sustained climbing, forest trails and technical descents.",
+    "keywords": "chaitangsi 柴古唐斯·括苍越野赛 China · Zhejiang · Taizhou"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Ninghai Ultra Challenge",
+    "url": "https://race.ruhike.com/en/races/ninghai/",
+    "summary": "A flowing course through Ninghai’s hills, old villages, bamboo forest and streams, with a well-known runner-focused culture.",
+    "keywords": "ninghai 宁海越野挑战赛 China · Zhejiang · Ninghai"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Moganshan Trail Run",
+    "url": "https://race.ruhike.com/en/races/moganshan/",
+    "summary": "A technical middle-to-long mountain race through bamboo forest, tea hills and Republican-era villas.",
+    "keywords": "moganshan 莫干山跑山赛 China · Zhejiang · Deqing"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Jiangnan 100 Miles",
+    "url": "https://race.ruhike.com/en/races/jiangnan100/",
+    "summary": "A long-distance tour of Jiangnan hills and old towns built around the 100-mile experience.",
+    "keywords": "jiangnan100 江南百英里 China · Zhejiang · Ningbo"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Chongli 168 Ultra Trail",
+    "url": "https://race.ruhike.com/en/races/chongli168/",
+    "summary": "Long-distance trail racing on Chongli’s Winter Olympic ski mountains, with summer alpine meadows and winter snow.",
+    "keywords": "chongli168 崇礼168超级越野赛 China · Hebei · Chongli"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Beijing TNF100",
+    "url": "https://race.ruhike.com/en/races/beijingtnf100/",
+    "summary": "A classic race in Beijing’s Western Hills and Great Wall country — one of the events that introduced trail running to China.",
+    "keywords": "beijingtnf100 北京TNF100越野赛 China · Beijing"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Wugongshan Trail Race",
+    "url": "https://race.ruhike.com/en/races/wugongshan/",
+    "summary": "Running above alpine meadows and cloud seas — one of China’s most distinctive ridge races, with fast-changing weather.",
+    "keywords": "wugongshan 武功山越野赛 China · Jiangxi · Pingxiang"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Yangshuo 110 Trail",
+    "url": "https://race.ruhike.com/en/races/yangshuo110/",
+    "summary": "A technical tour through karst peaks, Li River tributaries and farmland lanes.",
+    "keywords": "yangshuo110 阳朔110越野赛 China · Guangxi · Yangshuo"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Dalian 100 Trail Race",
+    "url": "https://race.ruhike.com/en/races/dalian100/",
+    "summary": "A coastal mountain race linking sea cliffs and ridge trails.",
+    "keywords": "dalian100 大连100越野赛 China · Liaoning · Dalian"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Siguniang Mountain Ultra",
+    "url": "https://race.ruhike.com/en/races/siguniang/",
+    "summary": "High-altitude alpine meadows beneath Sichuan’s snow peaks — magnificent, with altitude and weather the main variables.",
+    "keywords": "siguniang 四姑娘山超级越野跑 China · Sichuan · Aba"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Meili 100 Ultra",
+    "url": "https://race.ruhike.com/en/races/meili100/",
+    "summary": "A high-altitude mountain race beneath the Meili Snow Mountains — big elevation, big views.",
+    "keywords": "meili100 梅里100极限越野赛 China · Yunnan · Diqing"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Hong Kong 100 Ultra Marathon",
+    "url": "https://race.ruhike.com/en/races/hk100/",
+    "summary": "The landmark 100 km on the MacLehose Trail — coastline, beaches, ridges and city-fringe hills.",
+    "keywords": "hk100 香港100越野赛 China · Hong Kong"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "TransLantau",
+    "url": "https://race.ruhike.com/en/races/translantau/",
+    "summary": "Lantau Island’s coastal and mountain trails linking Lantau Peak, Tai O and beaches.",
+    "keywords": "translantau 大屿山越野赛 TransLantau China · Hong Kong · Lantau"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "UTMB — Ultra-Trail du Mont-Blanc",
+    "url": "https://race.ruhike.com/en/races/utmb/",
+    "summary": "The 100-mile world championship circling Mont Blanc through three countries — the benchmark of trail running.",
+    "keywords": "utmb 环勃朗峰越野赛 UTMB World · Europe · France / Italy / Switzerland"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "CCC — Courmayeur Champex Chamonix",
+    "url": "https://race.ruhike.com/en/races/ccc/",
+    "summary": "The 100 km centrepiece of UTMB week, running from Courmayeur via Champex to Chamonix.",
+    "keywords": "ccc CCC 库马约尔-霞慕尼-库马约尔 World · Europe · France / Italy / Switzerland"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "OCC — Orsières Champex Chamonix",
+    "url": "https://race.ruhike.com/en/races/occ/",
+    "summary": "The 50 km-class race of UTMB week from Orsières over the hills to Chamonix — fast and competitive.",
+    "keywords": "occ OCC 奥西耶尔-霞慕尼 World · Europe · Switzerland / France"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Ultra-Trail Mt. Fuji (UTMF)",
+    "url": "https://race.ruhike.com/en/races/utmf/",
+    "summary": "A 100-mile loop around Mount Fuji combining Japanese trail culture with iconic Fuji views.",
+    "keywords": "utmf 环富士山越野赛 UTMF World · Asia · Japan"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Western States 100-Mile Endurance Run",
+    "url": "https://race.ruhike.com/en/races/westernstates/",
+    "summary": "The world’s oldest 100-mile trail race, from Olympic Valley to Auburn.",
+    "keywords": "westernstates 西部100英里耐力赛 World · North America · USA"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Hardrock 100 Endurance Run",
+    "url": "https://race.ruhike.com/en/races/hardrock100/",
+    "summary": "A high-altitude 100-miler in Colorado’s San Juan Mountains, famed for technical ground, altitude and remoteness.",
+    "keywords": "hardrock100 硬石100英里耐力赛 World · North America · USA"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Lavaredo Ultra Trail",
+    "url": "https://race.ruhike.com/en/races/lavaredo/",
+    "summary": "A classic Dolomites race beneath the Tre Cime and dramatic limestone peaks.",
+    "keywords": "lavaredo 拉瓦雷多超级越野赛 World · Europe · Italy"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Transvulcania Ultratrail",
+    "url": "https://race.ruhike.com/en/races/transvulcania/",
+    "summary": "A volcanic island race on La Palma, descending from volcano to sea.",
+    "keywords": "transvulcania 特兰斯武尔卡尼亚越野赛 World · Europe · Spain · La Palma"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Ultra-Trail Australia",
+    "url": "https://race.ruhike.com/en/races/uta/",
+    "summary": "A Blue Mountains 100 km through cliffs, eucalyptus forest and waterfall trails.",
+    "keywords": "uta 澳大利亚超级越野赛 Ultra-Trail Australia World · Oceania · Australia"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Tarawera Ultramarathon",
+    "url": "https://race.ruhike.com/en/races/tarawera/",
+    "summary": "New Zealand trail running through Rotorua’s lakes, native forest and geothermal country.",
+    "keywords": "tarawera 塔拉威拉超级马拉松 World · Oceania · New Zealand"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Ultra-Trail Cape Town",
+    "url": "https://race.ruhike.com/en/races/utct/",
+    "summary": "Trail running across Table Mountain and the Cape Peninsula — dramatic and varied.",
+    "keywords": "utct 开普敦超级越野赛 World · Africa · South Africa"
+  },
+  {
+    "site": "race",
+    "type": "race",
+    "title": "Val d’Aran by UTMB",
+    "url": "https://race.ruhike.com/en/races/valdaran/",
+    "summary": "High Pyrenean trail racing in the Val d’Aran — technical, atmospheric and tough.",
+    "keywords": "valdaran 瓦尔达兰超级越野赛 World · Europe · Spain · Pyrenees"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "Quadrantids",
+    "url": "https://sky.ruhike.com/en/events/quadrantids/",
+    "summary": "One of the strongest showers of the year with a very short sharp maximum lasting only hours; the radiant stays low from the northern hemisphere, best after midnight.",
+    "keywords": "meteor shower sky event Boötes"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "Lyrids",
+    "url": "https://sky.ruhike.com/en/events/lyrids/",
+    "summary": "One of the oldest recorded showers: modest rates but occasional bright fireballs; the radiant rises in the evening, so viewing can start soon after dark.",
+    "keywords": "meteor shower sky event Lyra"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "Eta Aquariids",
+    "url": "https://sky.ruhike.com/en/events/etaaquariids/",
+    "summary": "Dust from Halley’s Comet: fast meteors that often leave brief trains. The radiant rises in the early hours from the northern hemisphere; southern latitudes see better rates.",
+    "keywords": "meteor shower sky event Aquarius"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "Perseids",
+    "url": "https://sky.ruhike.com/en/events/perseids/",
+    "summary": "The northern hemisphere’s favourite summer shower, from Comet Swift–Tuttle: a reliable peak, high rates and a radiant that climbs through the night.",
+    "keywords": "meteor shower sky event Perseus"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "Orionids",
+    "url": "https://sky.ruhike.com/en/events/orionids/",
+    "summary": "Another Halley’s Comet shower with a broad peak; moderate rates but swift meteors that often leave visible trains.",
+    "keywords": "meteor shower sky event Orion"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "Leonids",
+    "url": "https://sky.ruhike.com/en/events/leonids/",
+    "summary": "Famous for the 1966 meteor storm; in ordinary years rates are modest, but the meteors are extremely fast with occasional bright fireballs.",
+    "keywords": "meteor shower sky event Leo"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "Geminids",
+    "url": "https://sky.ruhike.com/en/events/geminids/",
+    "summary": "One of the year’s strongest showers, from debris of asteroid Phaethon: slower meteors, many bright ones and a radiant high early in the winter evening — ideal for newcomers.",
+    "keywords": "meteor shower sky event Gemini"
+  },
+  {
+    "site": "sky",
+    "type": "event",
+    "title": "Ursids",
+    "url": "https://sky.ruhike.com/en/events/ursids/",
+    "summary": "A low-rate shower near the winter solstice with a circumpolar radiant that never sets; a nice add-on rather than a dedicated trip.",
+    "keywords": "meteor shower sky event Ursa Minor"
+  }
+]
