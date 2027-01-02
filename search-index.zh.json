@@ -1852,23 +1852,23 @@
     "type": "trail",
     "title": "清凉峰北线",
     "url": "https://trail.ruhike.com/trails/qingliangfengbeixian/",
-    "summary": "清凉峰北环线，好走但景色一般，全程基本在树林里面，一段平缓路一段爬升路",
-    "keywords": "Qing Liang Feng Bei Xian qingliangfengbeixian china/zhejiang/hangzhou/linan 中国 · 浙江 · 杭州 · 临安区 huanxian 环形路线 Loop Route huanxian 乡间小道 乡间小道 树林区 树林区 多条小溪 多条小溪 乱石下坡段 乱石下坡段 岔路口右转 岔路口右转"
+    "summary": "从杭州市临安区清凉峰镇浙川村出发，约 14.2 km 环走清凉峰主峰区域，累计爬升约 1,340 m。前半程持续林道爬升，约 7.5 km 抵达主峰附近，后半程沿山脊与溪谷下撤；OSM 开源路线轨迹（非实测），高程由 SRTM 90 m DEM 推算。",
+    "keywords": "Qingliang Peak North Trail qingliangfengbeixian china/zhejiang/hangzhou/linan 中国 · 浙江 · 杭州 · 临安区 huanxian 环形路线 Loop Route huanxian 起点·浙川村 起点·浙川村 林道爬升段 林道爬升段 山脊过渡段 山脊过渡段 峰顶岔口 峰顶岔口 清凉峰主峰 清凉峰主峰 乱石下坡段 乱石下坡段 溪谷林道 溪谷林道 终点·浙川村外 终点·浙川村外"
   },
   {
     "site": "sky",
     "type": "sky",
     "title": "清凉峰北线 · 路线天气与朝霞晚霞",
     "url": "https://sky.ruhike.com/routes/qingliangfengbeixian/",
-    "summary": "清凉峰北线路线天气、未来 7 天徒步窗口、朝霞晚霞与观星评分（位置为所在省市近似中心，山区小气候需另核）。",
+    "summary": "清凉峰北线路线天气、未来 7 天徒步窗口、朝霞晚霞与观星评分。",
     "keywords": "清凉峰北线 中国 · 浙江 · 杭州 · 临安区 路线天气 朝霞 晚霞 观星 徒步窗口 空气质量"
   },
   {
     "site": "nav",
     "type": "nav",
-    "title": "清凉峰北线 · 路线导航与本地 GPX",
+    "title": "清凉峰北线 · 加密轨迹导航",
     "url": "https://nav.ruhike.com/routes/qingliangfengbeixian/",
-    "summary": "清凉峰北线导航页：暂未收录经核验的公开轨迹，可使用本地 GPX / KML 导入导航，并查看路线档案与下撤提示。",
+    "summary": "用西湖标毅线真实轨迹导航：定位跟随、进度、海拔、偏航提醒与语音播报。",
     "keywords": "清凉峰北线 中国 · 浙江 · 杭州 · 临安区 导航 轨迹 GPX KML 本地导入 偏航 离线地图"
   },
   {
