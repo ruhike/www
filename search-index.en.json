@@ -1853,7 +1853,7 @@
     "title": "Qingliang Peak North Trail",
     "url": "https://trail.ruhike.com/en/trails/qingliangfengbeixian/",
     "summary": "A 14.2 km loop from Zhechuan Village in Qingliangfeng Town, Lin’an, circling the Qingliang Peak area with about 1,340 m of ascent. A sustained forest climb leads to the summit area at about 7.5 km, then a ridge and valley descent returns; geometry is an OSM open route (not field-measured) with SRTM 90 m DEM elevations.",
-    "keywords": "清凉峰北线 qingliangfengbeixian china/zhejiang/hangzhou/linan China · Zhejiang · Hangzhou · Linan huanxian 环形路线 Loop Route huanxian 起点·浙川村 起点·浙川村 林道爬升段 林道爬升段 山脊过渡段 山脊过渡段 峰顶岔口 峰顶岔口 清凉峰主峰 清凉峰主峰 乱石下坡段 乱石下坡段 溪谷林道 溪谷林道 终点·浙川村外 终点·浙川村外"
+    "keywords": "清凉峰北线 qingliangfengbeixian china/zhejiang/hangzhou/linan China · Zhejiang · Hangzhou · Linan huanxian 环形路线 Loop Route huanxian 起点·浙川村 Start · Zhechuan Village 林道爬升段 Forest Track Climb 山脊过渡段 Ridge Transition 峰顶岔口 Summit Junction 清凉峰主峰 Qingliang Peak 乱石下坡段 Rocky Descent 溪谷林道 Valley Forest Track 终点·浙川村外 Finish · Outside Zhechuan"
   },
   {
     "site": "sky",
@@ -2378,26 +2378,26 @@
   {
     "site": "trail",
     "type": "trail",
-    "title": "Tian Mu Shan San Jian",
+    "title": "Tianmu Three Peaks Traverse",
     "url": "https://trail.ruhike.com/en/trails/tianmushansanjian/",
-    "summary": "Tian Mu Shan San Jian is a spirit transformation route in Zhejiang, Hangzhou, Linan — 27.0 km with about 1800 m of ascent, known for point-to-point, temples & shrines.",
-    "keywords": "天目山三尖 tianmushansanjian china/zhejiang/hangzhou/linan China · Zhejiang · Hangzhou · Linan chuanyue 穿越 Point-to-point simiao 寺庙道观 Temples & Shrines chuanyue simiao 太子尖日出观景台 太子尖日出观景台 上马啸岭古道 上马啸岭古道 百丈岭高山草甸 百丈岭高山草甸 童公尖乱石阵 童公尖乱石阵 杜鹃湖湿地 杜鹃湖湿地"
+    "summary": "A 25.6 km point-to-point traverse from Langguang Village in Lin’an, Hangzhou, to Zhoujia in Longgang Town, with about 1,800 m of ascent. The track follows the Tianmu ridge across Taizi Peak (1,557 m on OSM), Maxiao Ridge, Baizhangling pass, Huayanshi (1,598 m, the high point) and Tonggong Peak (1,554 m), then descends to Zhoujia. Geometry is an OSM open route (not field-measured); elevations come from SRTM 90 m DEM.",
+    "keywords": "天目山三尖 tianmushansanjian china/zhejiang/hangzhou/linan China · Zhejiang · Hangzhou · Linan chuanyue 穿越 Point-to-point simiao 寺庙道观 Temples & Shrines chuanyue simiao 起点·浪广村 Start · Langguang Village 太子尖 Taizi Peak 马啸岭 Maxiao Ridge 上马啸岭古道 Shangmaxiao Ridge Path 中马啸岭 Zhongmaxiao Ridge 下马啸岭 Xiamaxiao Ridge 百丈岭 Baizhangling Pass 花岩石 Huayanshi 童公尖 Tonggong Peak 终点·周家 Finish · Zhoujia"
   },
   {
     "site": "sky",
     "type": "sky",
-    "title": "Tian Mu Shan San Jian · route sky & glow",
+    "title": "Tianmu Three Peaks Traverse · route sky & glow",
     "url": "https://sky.ruhike.com/en/routes/tianmushansanjian/",
-    "summary": "Weather, 7-day hiking windows, glow and stargazing scores for Tian Mu Shan San Jian (weather uses the approximate regional centre — check local mountain microclimates separately).",
-    "keywords": "Tian Mu Shan San Jian China · Zhejiang · Hangzhou · Linan route weather glow stargazing hiking window air quality"
+    "summary": "Weather, 7-day hiking windows, glow and stargazing scores for Tianmu Three Peaks Traverse.",
+    "keywords": "Tianmu Three Peaks Traverse China · Zhejiang · Hangzhou · Linan route weather glow stargazing hiking window air quality"
   },
   {
     "site": "nav",
     "type": "nav",
-    "title": "Tian Mu Shan San Jian · route nav & local GPX",
+    "title": "Tianmu Three Peaks Traverse · encrypted track nav",
     "url": "https://nav.ruhike.com/en/routes/tianmushansanjian/",
-    "summary": "Navigation page for Tian Mu Shan San Jian: no verified public track yet — import your own GPX/KML locally and read the route dossier and bail-out notes.",
-    "keywords": "Tian Mu Shan San Jian China · Zhejiang · Hangzhou · Linan navigation track GPX KML local import off-track offline map"
+    "summary": "Navigate West Lake Biaoyi with live position, progress, altitude, off-track alerts and voice prompts.",
+    "keywords": "Tianmu Three Peaks Traverse China · Zhejiang · Hangzhou · Linan navigation track GPX KML local import off-track offline map"
   },
   {
     "site": "trail",
@@ -5714,26 +5714,26 @@
   {
     "site": "trail",
     "type": "trail",
-    "title": "Ji Xi Long Xu Shan Huan Xian",
+    "title": "Jixi Longxu Mountain Loop",
     "url": "https://trail.ruhike.com/en/trails/jixilongxushanhuanxian/",
-    "summary": "Ji Xi Long Xu Shan Huan Xian is a nascent soul route in Anhui, Xuancheng, Jixi County — 10.5 km with about 964 m of ascent, known for loop route, point-to-point, steep descents.",
-    "keywords": "绩溪龙须山环线 jixilongxushanhuanxian china/anhui/xuanchengshi/jixixian China · Anhui · Xuancheng · Jixi County huanxian 环形路线 Loop Route chuanyue 穿越 Point-to-point sujiang 陡降路段 Steep Descents huanxian chuanyue sujiang 油菜花田 油菜花田 人工台阶 人工台阶 垂直木梯 垂直木梯 高山沙漠 高山沙漠 风化石柱 风化石柱 龙须草甸 龙须草甸 废弃景区大门 废弃景区大门"
+    "summary": "A 9.6 km loop from Longchuan Village in Jixi County, Xuancheng, Anhui, with about 860 m of ascent. Stone paths and forest tracks lead to a demanding scramble section (km 2.6–4.3, tagged demanding_mountain_hiking on OSM), a summit spur and a ridge descent. The geometry is an OSM open route, not a field survey; elevations come from SRTM 90 m DEM.",
+    "keywords": "绩溪龙须山环线 jixilongxushanhuanxian china/anhui/xuanchengshi/jixixian China · Anhui · Xuancheng · Jixi County huanxian 环形路线 Loop Route chuanyue 穿越 Point-to-point sujiang 陡降路段 Steep Descents huanxian chuanyue sujiang 起点·龙川村 Start · Longchuan Village 山道爬升段 Mountain Path Climb 险峻攀爬段 Demanding Scramble 峰顶岔口 Summit Junction 龙须山主峰 Longxu Mountain Summit 山脊下撤段 Ridge Descent 林道收尾 Final Track 终点·龙川村外 Finish · Outside Longchuan"
   },
   {
     "site": "sky",
     "type": "sky",
-    "title": "Ji Xi Long Xu Shan Huan Xian · route sky & glow",
+    "title": "Jixi Longxu Mountain Loop · route sky & glow",
     "url": "https://sky.ruhike.com/en/routes/jixilongxushanhuanxian/",
-    "summary": "Weather, 7-day hiking windows, glow and stargazing scores for Ji Xi Long Xu Shan Huan Xian (weather uses the approximate regional centre — check local mountain microclimates separately).",
-    "keywords": "Ji Xi Long Xu Shan Huan Xian China · Anhui · Xuancheng · Jixi County route weather glow stargazing hiking window air quality"
+    "summary": "Weather, 7-day hiking windows, glow and stargazing scores for Jixi Longxu Mountain Loop.",
+    "keywords": "Jixi Longxu Mountain Loop China · Anhui · Xuancheng · Jixi County route weather glow stargazing hiking window air quality"
   },
   {
     "site": "nav",
     "type": "nav",
-    "title": "Ji Xi Long Xu Shan Huan Xian · route nav & local GPX",
+    "title": "Jixi Longxu Mountain Loop · encrypted track nav",
     "url": "https://nav.ruhike.com/en/routes/jixilongxushanhuanxian/",
-    "summary": "Navigation page for Ji Xi Long Xu Shan Huan Xian: no verified public track yet — import your own GPX/KML locally and read the route dossier and bail-out notes.",
-    "keywords": "Ji Xi Long Xu Shan Huan Xian China · Anhui · Xuancheng · Jixi County navigation track GPX KML local import off-track offline map"
+    "summary": "Navigate West Lake Biaoyi with live position, progress, altitude, off-track alerts and voice prompts.",
+    "keywords": "Jixi Longxu Mountain Loop China · Anhui · Xuancheng · Jixi County navigation track GPX KML local import off-track offline map"
   },
   {
     "site": "trail",
@@ -6724,23 +6724,23 @@
     "type": "trail",
     "title": "Kumano Kodo",
     "url": "https://trail.ruhike.com/en/trails/kumanokodo/",
-    "summary": "Kumano Kodo is a golden core route in Asia, Japan — 70.0 km with about 3000 m of ascent, known for pilgrimage, world heritage, ancient trail.",
-    "keywords": "熊野古道 kumanokodo world/asia/japan World · Asia · Japan chaosheng 朝圣之路 Pilgrimage shijie 世界文化遗产 World Heritage gudao 古道 Ancient Trail chaosheng shijie gudao 纪伊田边站 纪伊田边站 近露王子 近露王子 发心门王子 发心门王子 果无山 果无山 熊野本宫大社 熊野本宫大社 小口 小口 熊野那智大社 熊野那智大社 熊野速玉大社 熊野速玉大社"
+    "summary": "This page covers the core Nakahechi main line of Kumano Kodo: about 36.0 km from Takijiri-oji (Takijiri bus stop) in Tanabe, Wakayama, to Kumano Hongu Taisha, with roughly 1,950 m of ascent and 1,960 m of descent (smoothed SRTM 90 m DEM). It links Takijiri-oji, Takahara Kumano Shrine, Gyuba-doji, Chikatsuyu-oji, Tsugizakura-oji, Mikoshi Pass and Hosshinmon-oji. The track is an OSM open route, not field-measured — plan two to three gentle days.",
+    "keywords": "熊野古道 kumanokodo world/asia/japan World · Asia · Japan chaosheng 朝圣之路 Pilgrimage shijie 世界文化遗产 World Heritage gudao 古道 Ancient Trail chaosheng shijie gudao 起点·滝尻王子 Start · Takijiri-oji 不寝王子跡 Funezu-oji Ruins 高原熊野神社 Takahara Kumano Shrine 大門王子 Daimon-oji 十丈王子 Jujo-oji 上多和茶屋跡 Uwadawa Teahouse Ruins 箸折峠 Hashiori Pass 牛馬童子 Gyuba-doji 近露王子 Chikatsuyu-oji 比曽原王子 Hisohara-oji 継桜王子 Tsugizakura-oji 小広王子 Kobiro-oji 三越峠 Mikoshi Pass 発心門王子 Hosshinmon-oji 伏拝王子 Fushigami-oji 祓戸王子 Haraido-oji 终点·熊野本宮大社 Finish · Kumano Hongu Taisha"
   },
   {
     "site": "sky",
     "type": "sky",
     "title": "Kumano Kodo · route sky & glow",
     "url": "https://sky.ruhike.com/en/routes/kumanokodo/",
-    "summary": "Weather, 7-day hiking windows, glow and stargazing scores for Kumano Kodo (weather uses the approximate regional centre — check local mountain microclimates separately).",
+    "summary": "Weather, 7-day hiking windows, glow and stargazing scores for Kumano Kodo.",
     "keywords": "Kumano Kodo World · Asia · Japan route weather glow stargazing hiking window air quality"
   },
   {
     "site": "nav",
     "type": "nav",
-    "title": "Kumano Kodo · route nav & local GPX",
+    "title": "Kumano Kodo · encrypted track nav",
     "url": "https://nav.ruhike.com/en/routes/kumanokodo/",
-    "summary": "Navigation page for Kumano Kodo: no verified public track yet — import your own GPX/KML locally and read the route dossier and bail-out notes.",
+    "summary": "Navigate West Lake Biaoyi with live position, progress, altitude, off-track alerts and voice prompts.",
     "keywords": "Kumano Kodo World · Asia · Japan navigation track GPX KML local import off-track offline map"
   },
   {
@@ -6772,23 +6772,23 @@
     "type": "trail",
     "title": "Inca Trail to Machu Picchu",
     "url": "https://trail.ruhike.com/en/trails/incatrail/",
-    "summary": "Inca Trail to Machu Picchu is a nascent soul route in South America, Peru — 43.0 km with about 1800 m of ascent, known for world heritage.",
-    "keywords": "印加古道（马丘比丘经典段） incatrail world/southamerica/peru World · South America · Peru shijie 世界文化遗产 World Heritage shijie Km82出发点 Km82出发点 帕塔拉克塔遗址 帕塔拉克塔遗址 Wayllabamba营地 Wayllabamba营地 死女人山口 死女人山口 Sayacmarca遗址 Sayacmarca遗址 Phuyupatamarca遗址 Phuyupatamarca遗址 Wiñay Wayna Wiñay Wayna 太阳门 太阳门 马丘比丘 马丘比丘"
+    "summary": "A 35.8 km main-path traverse from the Choquellusca area in Machupicchu District, Cusco, toward Puente Ruinas / Machu Picchu town, with about 2,560 m of ascent and 3,210 m of descent (smoothed SRTM 90 m DEM). The track passes Willkarakay, Dead Woman’s Pass (4,215 m on OSM, the high point), Runkuraqay, Sayacmarca, Phuyupatamarca, Intipata, the Sun Gate and Machu Picchu citadel. It is an OSM open route, not field-measured; an official permit and licensed guide are required.",
+    "keywords": "印加古道（马丘比丘经典段） incatrail world/southamerica/peru World · South America · Peru shijie 世界文化遗产 World Heritage shijie 起点·Choquellusca 一带 Start · Choquellusca area Q'hanamarca 遗址 Q'hanamarca Ruins Willkarakay 遗址 Willkarakay Ruins 云雾森林爬升段 Cloud Forest Climb 死妇人垭口 Dead Woman’s Pass (Warmi Wañusca) Runkuraqay 遗址 Runkuraqay Ruins Runkurakay 垭口 Runkurakay Pass Sayacmarca 遗址 Sayacmarca Ruins Phuyupatamarca 遗址 Phuyupatamarca Ruins Intipata 遗址 Intipata Ruins 太阳门 Intipunku Intipunku (Sun Gate) 马丘比丘城堡 Machu Picchu Citadel 终点·普恩特鲁伊纳斯方向 Finish · Toward Puente Ruinas"
   },
   {
     "site": "sky",
     "type": "sky",
     "title": "Inca Trail to Machu Picchu · route sky & glow",
     "url": "https://sky.ruhike.com/en/routes/incatrail/",
-    "summary": "Weather, 7-day hiking windows, glow and stargazing scores for Inca Trail to Machu Picchu (weather uses the approximate regional centre — check local mountain microclimates separately).",
+    "summary": "Weather, 7-day hiking windows, glow and stargazing scores for Inca Trail to Machu Picchu.",
     "keywords": "Inca Trail to Machu Picchu World · South America · Peru route weather glow stargazing hiking window air quality"
   },
   {
     "site": "nav",
     "type": "nav",
-    "title": "Inca Trail to Machu Picchu · route nav & local GPX",
+    "title": "Inca Trail to Machu Picchu · encrypted track nav",
     "url": "https://nav.ruhike.com/en/routes/incatrail/",
-    "summary": "Navigation page for Inca Trail to Machu Picchu: no verified public track yet — import your own GPX/KML locally and read the route dossier and bail-out notes.",
+    "summary": "Navigate West Lake Biaoyi with live position, progress, altitude, off-track alerts and voice prompts.",
     "keywords": "Inca Trail to Machu Picchu World · South America · Peru navigation track GPX KML local import off-track offline map"
   },
   {
